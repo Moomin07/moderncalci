@@ -20,6 +20,7 @@
             min-height: 100vh;
             background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
             padding: 20px;
+            transition: background 0.5s ease;
         }
 
         .calculator-container {
@@ -29,6 +30,7 @@
             padding: 30px;
             box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
             border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
         }
 
         .calculator {
@@ -37,6 +39,7 @@
             border-radius: 20px;
             box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
             overflow: hidden;
+            transition: all 0.3s ease;
         }
 
         .calculator-header {
@@ -46,6 +49,7 @@
             padding: 20px;
             background: linear-gradient(to right, #0f2027, #203a43);
             color: white;
+            transition: all 0.3s ease;
         }
 
         .calculator-title {
@@ -71,6 +75,7 @@
             display: flex;
             flex-direction: column;
             justify-content: flex-end;
+            transition: all 0.3s ease;
         }
 
         .previous-operand {
@@ -80,6 +85,7 @@
             min-height: 27px;
             overflow: hidden;
             text-overflow: ellipsis;
+            transition: all 0.3s ease;
         }
 
         .current-operand {
@@ -91,6 +97,7 @@
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
+            transition: all 0.3s ease;
         }
 
         .button-grid {
@@ -99,6 +106,7 @@
             grid-gap: 2px;
             background: linear-gradient(to bottom right, #3a3a3a, #2a2a2a);
             padding: 2px;
+            transition: all 0.3s ease;
         }
 
         button {
@@ -201,6 +209,7 @@
             font-size: 0.9rem;
             opacity: 0.8;
             background: linear-gradient(to right, #0f2027, #203a43);
+            transition: all 0.3s ease;
         }
 
         /* Toggle buttons */
@@ -264,6 +273,7 @@
             grid-gap: 2px;
             background: linear-gradient(to bottom right, #3a3a3a, #2a2a2a);
             padding: 2px;
+            transition: all 0.3s ease;
         }
 
         .hidden {
@@ -278,13 +288,191 @@
             font-size: 0.9rem;
             min-height: 20px;
         }
+
+        /* Light theme */
+        .light-theme {
+            background: linear-gradient(135deg, #8EC5FC 0%, #E0C3FC 100%);
+        }
+
+        .light-theme .calculator-container {
+            background: rgba(255, 255, 255, 0.5);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .light-theme .calculator {
+            background: linear-gradient(to bottom right, #f5f7fa, #c3cfe2);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        }
+
+        .light-theme .calculator-header {
+            background: linear-gradient(to right, #e6e9f0, #eef1f5);
+            color: #2c3e50;
+        }
+
+        .light-theme .display {
+            background: linear-gradient(to right, #e6e9f0, #eef1f5);
+            color: #2c3e50;
+        }
+
+        .light-theme .previous-operand {
+            color: rgba(44, 62, 80, 0.7);
+        }
+
+        .light-theme .current-operand {
+            background: linear-gradient(to right, #4776E6, #8E54E9);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .light-theme .button-grid {
+            background: linear-gradient(to bottom right, #d4d4d4, #c4c4c4);
+        }
+
+        .light-theme button {
+            background: linear-gradient(to bottom, #e6e9f0, #eef1f5);
+            color: #2c3e50;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .light-theme button:hover {
+            background: linear-gradient(to bottom, #d6d9e0, #dee1e5);
+        }
+
+        .light-theme .operator {
+            background: linear-gradient(to bottom, #ff7e5f, #feb47b);
+            color: white;
+        }
+
+        .light-theme .operator:hover {
+            background: linear-gradient(to bottom, #ff8e6f, #fec48b);
+        }
+
+        .light-theme .function {
+            background: linear-gradient(to bottom, #d4d4d4, #c4c4c4);
+        }
+
+        .light-theme .function:hover {
+            background: linear-gradient(to bottom, #c4c4c4, #b4b4b4);
+        }
+
+        .light-theme .scientific {
+            background: linear-gradient(to bottom, #a8c0ff, #3f2b96);
+            color: white;
+        }
+
+        .light-theme .scientific:hover {
+            background: linear-gradient(to bottom, #b8d0ff, #4f3ba6);
+        }
+
+        .light-theme .memory-btn {
+            background: linear-gradient(to bottom, #d4d4d4, #c4c4c4);
+        }
+
+        .light-theme .memory-btn:hover {
+            background: linear-gradient(to bottom, #c4c4c4, #b4b4b4);
+        }
+
+        .light-theme .calculator-footer {
+            background: linear-gradient(to right, #e6e9f0, #eef1f5);
+            color: #2c3e50;
+        }
+
+        .light-theme .scientific-panel {
+            background: linear-gradient(to bottom right, #d4d4d4, #c4c4c4);
+        }
+
+        /* Dark blue theme */
+        .dark-blue-theme {
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+        }
+
+        .dark-blue-theme .calculator {
+            background: linear-gradient(to bottom right, #141E30, #243B55);
+        }
+
+        .dark-blue-theme .calculator-header {
+            background: linear-gradient(to right, #000428, #004e92);
+        }
+
+        .dark-blue-theme .display {
+            background: linear-gradient(to right, #000428, #004e92);
+        }
+
+        .dark-blue-theme .current-operand {
+            background: linear-gradient(to right, #00d2ff, #3a7bd5);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Purple theme */
+        .purple-theme {
+            background: linear-gradient(135deg, #4776E6, #8E54E9);
+        }
+
+        .purple-theme .calculator {
+            background: linear-gradient(to bottom right, #654ea3, #eaafc8);
+        }
+
+        .purple-theme .calculator-header {
+            background: linear-gradient(to right, #5C258D, #4389A2);
+        }
+
+        .purple-theme .display {
+            background: linear-gradient(to right, #5C258D, #4389A2);
+        }
+
+        .purple-theme .current-operand {
+            background: linear-gradient(to right, #ffecd2, #fcb69f);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Theme selector */
+        .theme-selector {
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+            gap: 10px;
+        }
+
+        .theme-btn {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            border: 2px solid white;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+
+        .theme-btn:hover {
+            transform: scale(1.1);
+        }
+
+        .theme-default {
+            background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+        }
+
+        .theme-light {
+            background: linear-gradient(135deg, #8EC5FC, #E0C3FC);
+        }
+
+        .theme-dark-blue {
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+        }
+
+        .theme-purple {
+            background: linear-gradient(135deg, #4776E6, #8E54E9);
+        }
     </style>
 </head>
-<body>
+<body class="theme-default">
     <div class="calculator-container">
         <div class="calculator">
             <div class="calculator-header">
-                <div class="calculator-title">SCIENTIFIC CALCULATOR</div>
+                <div class="calculator-title">MADYFICATION</div>
                 <div class="calculator-mode">DEG</div>
             </div>
             <div class="display">
@@ -349,7 +537,7 @@
                 <button class="function" data-action="close-parenthesis">)</button>
             </div>
             <div class="calculator-footer">
-                <i class="fas fa-calculator"></i> Scientific Calculator v3.0
+                <i class="fas fa-calculator"></i>Moomin's Calculator v3.4
             </div>
         </div>
         
@@ -358,6 +546,13 @@
         <div class="toggle-buttons">
             <button class="toggle-btn" id="mode-toggle">RAD</button>
             <button class="toggle-btn" id="history-toggle">History</button>
+        </div>
+        
+        <div class="theme-selector">
+            <div class="theme-btn theme-default" data-theme="default"></div>
+            <div class="theme-btn theme-light" data-theme="light"></div>
+            <div class="theme-btn theme-dark-blue" data-theme="dark-blue"></div>
+            <div class="theme-btn theme-purple" data-theme="purple"></div>
         </div>
     </div>
 
@@ -851,6 +1046,14 @@
         const historyToggle = document.getElementById('history-toggle');
         historyToggle.addEventListener('click', () => {
             calculator.showHistory();
+        });
+
+        // Theme switching
+        document.querySelectorAll('.theme-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const theme = btn.getAttribute('data-theme');
+                document.body.className = `${theme}-theme`;
+            });
         });
     </script>
 </body>
